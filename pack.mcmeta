@@ -6,7 +6,7 @@
       "max_inclusive": 64
     },
 	"min_format": 15,
-	"max_format": 97,
+	"max_format": 104,
     "description": "Obsidian inspired and minimal-ish UI"
   },
   "overlays": {
@@ -15,64 +15,73 @@
         "directory": "new_smithing",
         "formats": {
           "min_inclusive": 15,
-          "max_inclusive": 97
+          "max_inclusive": 104
         },
 			"min_format": 15,
-			"max_format": 97
+			"max_format": 104
       },
       {
         "directory": "post_slicer",
         "formats": {
           "min_inclusive": 18,
-          "max_inclusive": 97
+          "max_inclusive": 104
         },
 			"min_format": 18,
-			"max_format": 97
+			"max_format": 104
       },
       {
         "directory": "chase_the_skies",
         "formats": {
           "min_inclusive": 63,
-          "max_inclusive": 97
+          "max_inclusive": 104
         },
 			"min_format": 63,
-			"max_format": 97
+			"max_format": 104
       },
       {
         "directory": "mounts_of_mayhem",
 		"formats": {
           "min_inclusive": 70,
-          "max_inclusive": 97
+          "max_inclusive": 104
         },
 			"min_format": 70,
-			"max_format": 97
+			"max_format": 104
       },
       {
         "directory": "tiny_takeover",
 		"formats": {
           "min_inclusive": 76,
-          "max_inclusive": 97
+          "max_inclusive": 104
         },
 			"min_format": 76,
-			"max_format": 97
+			"max_format": 104
       },
       {
         "directory": "chaos_cubed",
 		"formats": {
           "min_inclusive": 84,
-          "max_inclusive": 97
+          "max_inclusive": 104
         },
 			"min_format": 84,
-			"max_format": 97
+			"max_format": 104
       },
       {
         "directory": "wilderness_bound",
 		"formats": {
           "min_inclusive": 89,
-          "max_inclusive": 97
+          "max_inclusive": 104
         },
 			"min_format": 89,
-			"max_format": 97
+			"max_format": 104
+      },
+      {
+        "directory": "deep_freeze",
+		"formats": {
+          "min_inclusive": 98,
+          "max_inclusive": 104
+        },
+			"min_format": 98,
+			"max_format": 104
       }
     ]
   }
